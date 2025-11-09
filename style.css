@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #0a0a0f;
+  color: #fff;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: linear-gradient(90deg, #4b0082, #8a2be2);
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(180deg, #0a0a0f, #2a005a);
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  color: #c4a2ff;
+}
+
+.hero p {
+  margin: 1rem 0;
+  color: #ddd;
+}
+
+.cta {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.servicios, .casos, .reseñas, .contacto {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.cards, .metrics {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.card, .metric-card {
+  background: #1a0033;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.card:hover, .metric-card:hover {
+  transform: scale(1.05);
+}
+
+.card h3, .metric-card h3 {
+  color: #c4a2ff;
+}
+
+.reviews blockquote {
+  margin: 1rem auto;
+  max-width: 600px;
+  background: #1a0033;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(138, 43, 226, 0.3);
+}
+
+#adsForm {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 1rem;
+}
+
+#adsForm input, #adsForm select, #adsForm button {
+  padding: 0.6rem;
+  border-radius: 5px;
+  border: none;
+}
+
+#adsForm button {
+  background: linear-gradient(90deg, #7f00ff, #e100ff);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #08000f;
+  color: #aaa;
+  font-size: 0.9rem;
+}
